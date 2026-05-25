@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- [RESPONSIVE FIX] Critical: ensures mobile viewport doesn't scale out -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <title>CleanCo Chennai — Premium Home Cleaning Services</title>
+  <meta name="description" content="Chennai's most trusted professional cleaning service. Deep cleaning, sofa, kitchen, bathroom, AC servicing and more. Book today.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="css/main.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    </head>
+<body class="page-enter">
+
+<!-- ─────────────────────────────── NAVBAR ─────────────────────────────── -->
+<header>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 3C6.24 3 4 5.24 4 8c0 2.85 2.92 7.21 5 9.46C11.08 15.21 14 10.85 14 8c0-2.76-2.24-5-5-5zm0 7.5c-1.38 0-2.5-1.12-2.5-2.5S7.62 5.5 9 5.5s2.5 1.12 2.5 2.5S10.38 10.5 9 10.5z"/>
+            <path d="M17 12c-1.93 0-3.5 1.57-3.5 3.5 0 2.62 3.5 6.5 3.5 6.5s3.5-3.88 3.5-6.5C20.5 13.57 18.93 12 17 12zm0 4.75c-.69 0-1.25-.56-1.25-1.25S16.31 14.25 17 14.25s1.25.56 1.25 1.25-.56 1.25-1.25 1.25z"/>
+          </svg>
+        </div>
+        CleanCo
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#testimonials">Reviews</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="tel:+919876543210" class="btn-outline">📞 Call Us</a>
+        <a href="contact.html" class="btn-primary">Book Now →</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="active">Home</a>
+    <a href="services.html">Services</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#testimonials">Reviews</a>
+    <a href="index.html#faq">FAQ</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn-primary">Book a Cleaning →</a>
+  </div>
+</header>
+
+
+<!-- ─────────────────────────────── HERO ───────────────────────────────── -->
+<section class="hero-section">
+  <div class="hero-bg-circle"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge"><span class="dot"></span> Serving 5,000+ Chennai Homes</div>
+        <h1 class="hero-h1">
+          Chennai's Most Trusted<br>
+          <em>Home Cleaning</em><br>
+          Experts
+        </h1>
+        <p class="hero-p">
+          Professional, background-verified cleaners delivering spotless results across Chennai. Deep cleaning, sofa care, AC servicing, and more — all at transparent pricing.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">Book a Service →</a>
+          <a href="services.html" class="btn-outline">View Services</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num">5,000+</div>
+            <div class="hero-stat-label">Happy Clients</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">4.9★</div>
+            <div class="hero-stat-label">Average Rating</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">8 yrs</div>
+            <div class="hero-stat-label">In Business</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <!-- [RESPONSIVE FIX] Removed erroneous nested .hero-img-wrap + .hero-img-placeholder wrapping -->
+        <div class="hero-img-wrap">
+          <img src="images/background2.avif" alt="Professional home cleaning in Chennai">
+        </div>
+        <div class="hero-pill hero-pill-tl">
+          <div class="pill-icon" style="background:#FFF3E0;">🧹</div>
+          <div>
+            <div class="pill-text-label">Same-Day</div>
+            <div class="pill-text-val">Service Available</div>
+          </div>
+        </div>
+        <div class="hero-pill hero-pill-br">
+          <div class="pill-icon" style="background:#E8F5E9;">✅</div>
+          <div>
+            <div class="pill-text-label">Satisfaction</div>
+            <div class="pill-text-val">100% Guaranteed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="trust-bar">
+    <div class="container">
+      <div class="trust-inner">
+        <div class="trust-item">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          Background Verified Professionals
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          Same-Day Booking Available
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+          Transparent, Upfront Pricing
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          100% Satisfaction Guarantee
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────── SERVICES ────────────────────────────── -->
+<section class="services-section" id="services">
+  <div class="container">
+    <div class="services-header reveal">
+      <div>
+        <span class="section-label">What We Do</span>
+        <h2 class="section-title">Professional Cleaning<br>for Every Corner</h2>
+      </div>
+      <p class="section-sub">From studio apartments to sprawling villas, our trained specialists deliver consistent, premium-quality results every time.</p>
+    </div>
+
+    <div class="services-grid reveal">
+      <a href="bedroom-cleaning.html" class="service-card">
+        <div class="service-img">
+          <img src="images/Bedroom.png" alt="Bedroom deep cleaning service" loading="lazy">
+          <span class="service-tag">Popular</span>
+        </div>
+        <div class="service-body">
+          <h3 class="service-title">Bedroom Cleaning</h3>
+          <p class="service-desc">Mattresses, furniture, wardrobes, and every surface — deep cleaned with eco-safe products.</p>
+          <span class="service-link">Learn more <span>→</span></span>
+        </div>
+      </a>
+
+      <a href="livingroom-cleaning.html" class="service-card">
+        <div class="service-img">
+          <img src="images/Livingroom.png" alt="Living room and sofa cleaning" loading="lazy">
+        </div>
+        <div class="service-body">
+          <h3 class="service-title">Living Room Cleaning</h3>
+          <p class="service-desc">Steam and dry-clean methods that eliminate allergens, stains, and odors from upholstery and floors.</p>
+          <span class="service-link">Learn more <span>→</span></span>
+        </div>
+      </a>
+
+      <a href="kitchen-cleaning.html" class="service-card">
+        <div class="service-img">
+          <img src="images/kichen.png" alt="Kitchen deep cleaning" loading="lazy">
+          <span class="service-tag">Best Value</span>
+        </div>
+        <div class="service-body">
+          <h3 class="service-title">Kitchen Cleaning</h3>
+          <p class="service-desc">Degreasing, chimney cleaning, countertops, tiles, hob, and all appliance surfaces.</p>
+          <span class="service-link">Learn more <span>→</span></span>
+        </div>
+      </a>
+
+      <a href="bathroom-cleaning.html" class="service-card">
+        <div class="service-img">
+          <img src="images/Bathroom.png" alt="Bathroom sanitization" loading="lazy">
+        </div>
+        <div class="service-body">
+          <h3 class="service-title">Bathroom Cleaning</h3>
+          <p class="service-desc">Hospital-grade disinfectants, descaling, grout cleaning, and complete fixture restoration.</p>
+          <span class="service-link">Learn more <span>→</span></span>
+        </div>
+      </a>
+
+      <a href="balcony-cleaning.html" class="service-card">
+        <div class="service-img">
+          <img src="images/Balcony.png" alt="Balcony and terrace cleaning" loading="lazy">
+        </div>
+        <div class="service-body">
+          <h3 class="service-title">Balcony Cleaning</h3>
+          <p class="service-desc">Pressure washing, grill scrubbing, and anti-moss treatment for outdoor spaces.</p>
+          <span class="service-link">Learn more <span>→</span></span>
+        </div>
+      </a>
+
+      <a href="wardrobe-cleaning.html" class="service-card">
+        <div class="service-img">
+          <img src="images/Wardrobe.png" alt="Wardrobe deep cleaning" loading="lazy">
+        </div>
+        <div class="service-body">
+          <h3 class="service-title">Wardrobe Cleaning</h3>
+          <p class="service-desc">Interior sanitization, anti-fungal treatment, and organisation support for your closets.</p>
+          <span class="service-link">Learn more <span>→</span></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────── OFFERS ─────────────────────────────── -->
+<section class="offers-section">
+  <div class="container">
+    <div class="offers-grid reveal">
+      <div class="offer-card light">
+        <div class="offer-deco"></div>
+        <div class="offer-eyebrow">Limited Time Offer</div>
+        <h2 class="offer-headline">20% Off<br>Deep Cleaning</h2>
+        <p class="offer-sub">Book a full-home deep cleaning package this month and save 20%. Covers all rooms, bathrooms, and kitchen.</p>
+        <a href="#contact" class="btn-primary">Claim This Offer →</a>
+      </div>
+      <div class="offer-card dark">
+        <div class="offer-deco"></div>
+        <div class="offer-eyebrow">Complimentary</div>
+        <h2 class="offer-headline">Free Home<br>Inspection</h2>
+        <p class="offer-sub">Not sure what your home needs? Our specialist visits your home and gives a free no-obligation assessment.</p>
+        <a href="tel:+919876543210" class="btn-white">Schedule Free Visit →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────── WHY US (FEATURES) ──────────────────── -->
+<section class="features-section" id="about">
+  <div class="container">
+    <div class="features-inner">
+      <div class="features-visual reveal">
+        <!-- [RESPONSIVE FIX] Removed erroneous nested .hero-img-wrap inside .features-img-wrap -->
+        <div class="features-img-wrap">
+          <img src="images/allwork.png" alt="CleanCo cleaning team at work" loading="lazy">
+        </div>
+        <div class="features-badge">
+          <div class="features-badge-num">8+</div>
+          <div class="features-badge-txt">Years of<br>Excellence</div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <span class="section-label">Why Choose CleanCo</span>
+        <h2 class="section-title">The CleanCo<br>Difference</h2>
+        <p class="section-sub" style="margin-bottom:32px;">We've earned the trust of Chennai families through rigorous quality standards and genuine care for every home we enter.</p>
+
+        <div class="features-list">
+          <div class="feature-item">
+            <div class="feature-icon">🔍</div>
+            <div>
+              <div class="feature-title">Verified & Trained Staff</div>
+              <p class="feature-desc">Every cleaner undergoes background verification, reference checks, and a structured 40-hour training program before their first assignment.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">💰</div>
+            <div>
+              <div class="feature-title">No Hidden Charges</div>
+              <p class="feature-desc">You see the full price before we start. No surprises, no add-ons you didn't agree to — guaranteed.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">⚡</div>
+            <div>
+              <div class="feature-title">Same-Day Availability</div>
+              <p class="feature-desc">Need a cleaning today? Our dispatch network covers all Chennai zones, often within 3 hours of booking.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🏆</div>
+            <div>
+              <div class="feature-title">Re-clean If Not Satisfied</div>
+              <p class="feature-desc">If any area misses our standard, we return within 24 hours and re-clean it — at absolutely no extra cost.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────── CATEGORIES ─────────────────────────── -->
+<section class="categories-section">
+  <div class="container">
+    <span class="section-label">Service Scope</span>
+    <h2 class="section-title">We Clean Every<br>Kind of Space</h2>
+    <p class="section-sub">From a compact apartment to a corporate office, our teams are equipped and experienced for it all.</p>
+
+    <div class="categories-grid reveal">
+      <div class="cat-card"><div class="cat-emoji">🏢</div><div class="cat-name">Apartment Cleaning</div><div class="cat-sub">1BHK to 4BHK</div></div>
+      <div class="cat-card"><div class="cat-emoji">💼</div><div class="cat-name">Office Cleaning</div><div class="cat-sub">Daily or weekly basis</div></div>
+      <div class="cat-card"><div class="cat-emoji">🏠</div><div class="cat-name">Villa & Bungalow</div><div class="cat-sub">Full property deep clean</div></div>
+      <div class="cat-card"><div class="cat-emoji">💧</div><div class="cat-name">Water Tank Cleaning</div><div class="cat-sub">Sump & overhead tanks</div></div>
+      <div class="cat-card"><div class="cat-emoji">❄️</div><div class="cat-name">AC Servicing</div><div class="cat-sub">Filter & coil cleaning</div></div>
+      <div class="cat-card"><div class="cat-emoji">🪟</div><div class="cat-name">Glass & Window</div><div class="cat-sub">Streak-free finish</div></div>
+      <div class="cat-card"><div class="cat-emoji">🛠️</div><div class="cat-name">Post-Renovation</div><div class="cat-sub">Construction dust removal</div></div>
+      <div class="cat-card"><div class="cat-emoji">🎉</div><div class="cat-name">Post-Event Cleanup</div><div class="cat-sub">Quick turnaround</div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────── CTA BANNER ─────────────────────────── -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <div class="cta-left">
+        <div class="cta-label">Premium Home Care</div>
+        <h2 class="cta-headline">Ready for a Truly<br>Clean Home?</h2>
+        <p class="cta-sub">Join over 5,000 Chennai families who trust CleanCo for consistent, professional cleaning services. Book in under 60 seconds.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn-white">Book Premium Clean →</a>
+        <a href="https://wa.me/919876543210" target="_blank" class="btn-primary" style="background:#25D366;box-shadow:0 4px 20px rgba(37,211,102,0.30);">💬 WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────── TESTIMONIALS ────────────────────────── -->
+<section class="testimonials-section" id="testimonials">
+  <div class="container">
+    <span class="section-label">Customer Stories</span>
+    <h2 class="section-title">What Chennai Homeowners Say</h2>
+    <p class="section-sub">Real reviews from real customers across Chennai.</p>
+
+    <div class="testimonials-grid reveal">
+      <div class="testimonial-card">
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="testimonial-text">"Booked CleanCo for a full home deep clean before a family event. The team was punctual, thorough, and incredibly professional. My home looked brand new — I couldn't believe the difference."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">R</div>
+          <div><div class="author-name">Rajesh Kumar</div><div class="author-role">Adyar, Chennai</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="testimonial-text">"I was skeptical at first, but the pricing was honest and the results were outstanding. My sofa looks like it just arrived from the showroom. Will definitely be a regular customer."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">P</div>
+          <div><div class="author-name">Priya Sundaram</div><div class="author-role">Anna Nagar, Chennai</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="testimonial-text">"Used their post-renovation cleaning service and was thoroughly impressed. They tackled every speck of construction dust with precision. Friendly team and excellent communication throughout."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">A</div>
+          <div><div class="author-name">Arun Krishnamurthy</div><div class="author-role">OMR, Chennai</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────── FAQ ────────────────────────────────── -->
+<section class="faq-section" id="faq">
+  <div class="container">
+    <div class="faq-inner">
+      <div class="reveal">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-sub">Have questions before you book? Here are the answers our customers ask most often.</p>
+        <div style="margin-top:28px;">
+          <a href="#contact" class="btn-primary">Still have questions? Contact Us →</a>
+        </div>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">How do I book a cleaning service?<span class="faq-icon">+</span></button>
+          <div class="faq-a">Simply fill out the contact form on this page, call us directly, or send us a WhatsApp message. We'll confirm your slot within 30 minutes.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Are the cleaning staff verified?<span class="faq-icon">+</span></button>
+          <div class="faq-a">Yes. Every team member undergoes a thorough background check, identity verification, and a 40-hour cleaning skills training before joining our team.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Do I need to provide cleaning supplies?<span class="faq-icon">+</span></button>
+          <div class="faq-a">No — our team arrives with all necessary equipment and eco-friendly, certified cleaning products. You don't need to arrange anything.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">What if I'm not satisfied with the service?<span class="faq-icon">+</span></button>
+          <div class="faq-a">We offer a 24-hour re-clean guarantee. If any area doesn't meet our standards, simply let us know and we'll return to fix it — free of charge.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Do you offer same-day bookings?<span class="faq-icon">+</span></button>
+          <div class="faq-a">Yes, we typically offer same-day service across most areas of Chennai, subject to team availability. Call us to check your slot.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Which areas of Chennai do you cover?<span class="faq-icon">+</span></button>
+          <div class="faq-a">We serve all major areas including Adyar, Anna Nagar, Velachery, OMR, Nungambakkam, T. Nagar, Porur, Chromepet, and more. Contact us to confirm your locality.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────── CONTACT ─────────────────────────────── -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="reveal">
+        <span class="section-label">Get in Touch</span>
+        <h2 class="section-title">Let's Make Your<br>Home Spotless</h2>
+        <p class="section-sub">Reach out to book a service, get a quote, or ask any questions. We respond within 30 minutes.</p>
+        <div class="contact-info-list">
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📍</div>
+            <div>
+              <div class="contact-info-label">Service Area</div>
+              <div class="contact-info-val">All Zones, Chennai, Tamil Nadu</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📞</div>
+            <div>
+              <div class="contact-info-label">Phone / WhatsApp</div>
+              <div class="contact-info-val"><a href="tel:+919876543210">+91 98765 43210</a></div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">🕒</div>
+            <div>
+              <div class="contact-info-label">Working Hours</div>
+              <div class="contact-info-val">7:00 AM — 9:00 PM, All Days</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap reveal">
+        <h3 class="form-title">Book a Service</h3>
+        <form onsubmit="event.preventDefault();">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label for="fphone">Phone / WhatsApp</label>
+              <input type="tel" id="fphone" placeholder="+91 98765 43210" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="femail">Email Address</label>
+            <input type="email" id="femail" placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="fservice">Service Required</label>
+            <select id="fservice">
+              <option value="" disabled selected>Select a service…</option>
+              <option>Home Deep Cleaning</option>
+              <option>Sofa & Upholstery</option>
+              <option>Kitchen Detailing</option>
+              <option>Bathroom Sanitization</option>
+              <option>AC Servicing</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" placeholder="Tell us about your space, preferred date/time, or any special requirements…"></textarea>
+          </div>
+          <button type="submit" class="btn-primary form-submit" onclick="handleSubmit(this)">Submit Booking Request →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────── FOOTER ──────────────────────────────── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 3C6.24 3 4 5.24 4 8c0 2.85 2.92 7.21 5 9.46C11.08 15.21 14 10.85 14 8c0-2.76-2.24-5-5-5zm0 7.5c-1.38 0-2.5-1.12-2.5-2.5S7.62 5.5 9 5.5s2.5 1.12 2.5 2.5S10.38 10.5 9 10.5z"/>
+              <path d="M17 12c-1.93 0-3.5 1.57-3.5 3.5 0 2.62 3.5 6.5 3.5 6.5s3.5-3.88 3.5-6.5C20.5 13.57 18.93 12 17 12zm0 4.75c-.69 0-1.25-.56-1.25-1.25S16.31 14.25 17 14.25s1.25.56 1.25 1.25-.56 1.25-1.25 1.25z"/>
+            </svg>
+          </div>
+          CleanCo
+        </a>
+        <p>Chennai's most trusted professional home and office cleaning service. Verified staff, guaranteed satisfaction, fair prices.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn" aria-label="Facebook">f</a>
+          <a href="#" class="social-btn" aria-label="Instagram">ig</a>
+          <a href="https://wa.me/919876543210" class="social-btn" aria-label="WhatsApp">wa</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <div class="footer-links">
+          <a href="bedroom-cleaning.html">Bedroom Cleaning</a>
+          <a href="livingroom-cleaning.html">Living Room</a>
+          <a href="kitchen-cleaning.html">Kitchen Cleaning</a>
+          <a href="bathroom-cleaning.html">Bathroom Cleaning</a>
+          <a href="balcony-cleaning.html">Balcony Cleaning</a>
+          <a href="wardrobe-cleaning.html">Wardrobe Cleaning</a>
+          <a href="services.html">All Services</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <div class="footer-links">
+          <a href="index.html#about">About Us</a>
+          <a href="#">Our Team</a>
+          <a href="#">Careers</a>
+          <a href="#">Blog</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <div class="footer-links">
+          <a href="tel:+919876543210">+91 98765 43210</a>
+          <a href="https://wa.me/919876543210">WhatsApp Us</a>
+          <a href="#">Chennai, Tamil Nadu</a>
+          <a href="#">Mon — Sun: 7AM — 9PM</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 CleanCo Chennai. All rights reserved.</span>
+      <span><a href="#" style="color:inherit;">Privacy Policy</a> · <a href="#" style="color:inherit;">Terms of Service</a></span>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ─────────────────────────────── FLOATING WA ─────────────────────────── -->
+<a href="https://wa.me/919876543210" target="_blank" class="wa-float" aria-label="WhatsApp">💬</a>
+
+
+<!-- ─────────────────────────────── SCRIPTS ─────────────────────────────── -->
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Contact & Book — CleanCo Chennai</title>
+  <meta name="description" content="Book CleanCo home cleaning in Chennai. Call, WhatsApp, or send a booking request — same-day slots available across the city." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/main.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    </head>
+<body class="page-enter">
+
+<!-- ─────────────────────────────── NAVBAR ─────────────────────────────── -->
+<header>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 3C6.24 3 4 5.24 4 8c0 2.85 2.92 7.21 5 9.46C11.08 15.21 14 10.85 14 8c0-2.76-2.24-5-5-5zm0 7.5c-1.38 0-2.5-1.12-2.5-2.5S7.62 5.5 9 5.5s2.5 1.12 2.5 2.5S10.38 10.5 9 10.5z"/>
+            <path d="M17 12c-1.93 0-3.5 1.57-3.5 3.5 0 2.62 3.5 6.5 3.5 6.5s3.5-3.88 3.5-6.5C20.5 13.57 18.93 12 17 12zm0 4.75c-.69 0-1.25-.56-1.25-1.25S16.31 14.25 17 14.25s1.25.56 1.25 1.25-.56 1.25-1.25 1.25z"/>
+          </svg>
+        </div>
+        CleanCo
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#testimonials">Reviews</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="tel:+919876543210" class="btn-outline">📞 Call Us</a>
+        <a href="contact.html" class="btn-primary">Book Now →</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#testimonials">Reviews</a>
+    <a href="index.html#faq">FAQ</a>
+    <a href="contact.html" class="active">Contact</a>
+    <a href="contact.html" class="btn-primary">Book a Cleaning →</a>
+  </div>
+</header>
+
+<main class="main-wrapper">
+  <section class="contact-section page-card" id="contact">
+
+    <!-- ── Left: Info Panel ── -->
+    <div class="contact-left">
+      <div>
+        <span class="section-label">Get in Touch</span>
+        <h2 class="section-title">Let's Make Your<br>Home <em>Spotless</em></h2>
+        <p class="section-sub">Reach out to book a service, get a custom quote, or ask any questions. Our team is always ready to help.</p>
+      </div>
+
+      <div class="contact-info-list">
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📍</div>
+          <div>
+            <div class="contact-info-label">Service Area</div>
+            <div class="contact-info-val">All Zones, Chennai, Tamil Nadu</div>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📞</div>
+          <div>
+            <div class="contact-info-label">Phone / WhatsApp</div>
+            <div class="contact-info-val">
+              <a href="tel:+919876543210">+91 98765 43210</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📧</div>
+          <div>
+            <div class="contact-info-label">Email</div>
+            <div class="contact-info-val">
+              <a href="mailto:hello@cleanco.in">hello@cleanco.in</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon">🕒</div>
+          <div>
+            <div class="contact-info-label">Working Hours</div>
+            <div class="contact-info-val">7:00 AM — 9:00 PM, All Days</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="response-badge">Responds within 30 minutes</div>
+    </div>
+
+    <!-- ── Right: Form Panel ── -->
+    <div class="contact-right">
+      <h3 class="form-title">Send Us a Message</h3>
+      <p class="form-subtitle">Fill out the form and we'll get back to you shortly.</p>
+
+      <form action="#" method="post" novalidate onsubmit="event.preventDefault(); handleContactSubmit(this);">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name" name="first_name" placeholder="Arun" required />
+          </div>
+          <div class="form-group">
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name" name="last_name" placeholder="Kumar" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="arun@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone / WhatsApp</label>
+          <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" />
+        </div>
+
+        <div class="form-group">
+          <label for="service">Service Required</label>
+          <div class="select-wrap">
+            <select id="service" name="service">
+              <option value="" disabled selected>Select a service…</option>
+              <option value="deep-cleaning">Deep Cleaning</option>
+              <option value="regular-cleaning">Regular Cleaning</option>
+              <option value="move-in-out">Move-In / Move-Out Cleaning</option>
+              <option value="sofa-carpet">Sofa &amp; Carpet Cleaning</option>
+              <option value="kitchen">Kitchen Deep Clean</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell us about your space, preferred date/time, or any special requirements…"></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">
+          Send Message
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </button>
+
+        <p class="privacy-note">🔒 Your information is kept private and never shared.</p>
+
+      </form>
+    </div>
+
+  </section>
+</main>
+
+<!-- ─────────────────────────────── FOOTER ──────────────────────────────── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 3C6.24 3 4 5.24 4 8c0 2.85 2.92 7.21 5 9.46C11.08 15.21 14 10.85 14 8c0-2.76-2.24-5-5-5zm0 7.5c-1.38 0-2.5-1.12-2.5-2.5S7.62 5.5 9 5.5s2.5 1.12 2.5 2.5S10.38 10.5 9 10.5z"/>
+              <path d="M17 12c-1.93 0-3.5 1.57-3.5 3.5 0 2.62 3.5 6.5 3.5 6.5s3.5-3.88 3.5-6.5C20.5 13.57 18.93 12 17 12zm0 4.75c-.69 0-1.25-.56-1.25-1.25S16.31 14.25 17 14.25s1.25.56 1.25 1.25-.56 1.25-1.25 1.25z"/>
+            </svg>
+          </div>
+          CleanCo
+        </a>
+        <p>Chennai's most trusted professional home and office cleaning service. Verified staff, guaranteed satisfaction, fair prices.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn" aria-label="Facebook">f</a>
+          <a href="#" class="social-btn" aria-label="Instagram">ig</a>
+          <a href="https://wa.me/919876543210" class="social-btn" aria-label="WhatsApp">wa</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <div class="footer-links">
+          <a href="services.html">Home Deep Cleaning</a>
+          <a href="services.html">Sofa Cleaning</a>
+          <a href="services.html">Kitchen Cleaning</a>
+          <a href="services.html">Bathroom Sanitization</a>
+          <a href="services.html">AC Servicing</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <div class="footer-links">
+          <a href="index.html#about">About Us</a>
+          <a href="#">Our Team</a>
+          <a href="#">Careers</a>
+          <a href="#">Blog</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <div class="footer-links">
+          <a href="tel:+919876543210">+91 98765 43210</a>
+          <a href="https://wa.me/919876543210">WhatsApp Us</a>
+          <a href="#">Chennai, Tamil Nadu</a>
+          <a href="#">Mon — Sun: 7AM — 9PM</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 CleanCo Chennai. All rights reserved.</span>
+      <span><a href="#" style="color:inherit;">Privacy Policy</a> · <a href="#" style="color:inherit;">Terms of Service</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ─────────────────────────────── FLOATING WA ─────────────────────────── -->
+<a href="https://wa.me/919876543210" target="_blank" class="wa-float" aria-label="WhatsApp">💬</a>
+
+<!-- ─────────────────────────────── SCRIPTS ─────────────────────────────── -->
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
